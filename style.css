@@ -43,6 +43,8 @@ img { max-width: 100%; display: block; }
 }
 
 .site-header .container {
+  max-width: 1240px;
+  column-gap: 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -51,6 +53,7 @@ img { max-width: 100%; display: block; }
 }
 
 .site-brand {
+  flex-shrink: 0;
   font-family: var(--serif);
   font-size: 1.15rem;
   font-weight: 600;
@@ -457,6 +460,13 @@ footer a:hover { color: #fff; }
 .mt-24 { margin-top: 24px; }
 
 /* ===== Responsive ===== */
+@media (max-width: 1180px) {
+  .site-header .container { flex-direction: column; align-items: flex-start; }
+  .site-brand { padding: 10px 0 2px; }
+  .site-nav { padding-bottom: 6px; }
+  .site-nav a { padding: 8px 9px; }
+}
+
 @media (max-width: 860px) {
   .home-grid { grid-template-columns: 1fr; }
   .two-col   { grid-template-columns: 1fr; }
